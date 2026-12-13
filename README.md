@@ -1,84 +1,63 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=33E6F7&height=200&section=header&text=ROBEL%20AMARE&fontSize=48&fontColor=0D1117&animation=fadeIn&theme=phantom" width="100%" style="border-radius: 10px; margin-bottom: 20px;" alt="Waving AI Header Banner">
+
+<img src="./assets/hero.svg" width="100%" alt="Robel Amare: AI and Machine Learning Enthusiast">
+
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=32&duration=2500&pause=1000&color=33E6F7&center=true&vCenter=true&random=false&width=600&lines=Hi,+I'm+Robel+Amare+%F0%9F%91%8B;.AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Architecting+Neural+Networks;Translating+Data+into+Intelligence" alt="Typing SVG" />
-  </a>
-</div>
 
-<p align="center">
-  <a href="https://github.com/RobelAmare" target="_blank">
-    <img src="https://img.shields.io/badge/GITHUB-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="mailto:amarerobel2@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://linkedin.com/in/" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-</p>
+<a href="https://github.com/RobelAmare"><img src="./assets/btn-github.svg" width="200" alt="GitHub"></a>&nbsp;&nbsp;
+<a href="mailto:amarerobel2@gmail.com"><img src="./assets/btn-gmail.svg" width="200" alt="Email"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/robel-amare"><img src="./assets/btn-linkedin.svg" width="200" alt="LinkedIn"></a>
 
-<hr>
-
-### 🧠 About Me 
-
-> *"The goal is to turn data into information, and information into insight."*
-
- Obsessed with the frontiers of **Artificial Intelligence**. I build systems that learn, adapt, and solve complex challenges.
-
-<ul>
-  <li>🧠 Currently Learning **Deep Learning & Computer Vision**.</li>
-  <li>🌱 Exploring the potential of **Generative Adversarial Networks (GANs)** and **LLMs**.</li>
-  <li>⚙️ Actively building scalable ML pipelines.</li>
-  <li>💬 Ask me about **Neural Architecture Search**.</li>
-</ul>
-
-<hr>
-
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <br>
-  
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=RobelAmare&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=33E6F7&icon_color=33E6F7&text_color=ffffff&rank_icon=title" alt="Robel's Github Stats" width="48%" />
-  </a>
-  
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RobelAmare&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=33E6F7&text_color=ffffff" alt="Top Languages" width="48%" />
-  </a>
 </div>
 
 <div align="center">
-  <br>
-  <img src="https://activity-graph.feri.win/RobelAmare.svg?theme=monokai&bg=0D1117&color=ffffff&line=33E6F7&point=33E6F7" alt="Robel Amare's Contribution Graph" />
+
+<img src="./assets/h-about.svg" width="100%" alt="About me">
+<img src="./assets/terminal.svg" width="100%" alt="Learning Deep Learning and Computer Vision. Exploring GANs and LLMs. Building scalable ML pipelines. Ask me about Neural Architecture Search.">
+
 </div>
 
-### 🛠️ The Tools
-
 <div align="center">
-  <br>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/SciPy-0053A0?style=for-the-badge&logo=scipy&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=Jupyter&logoColor=white" />
+
+<img src="./assets/h-lab.svg" width="100%" alt="The lab">
+<img src="./assets/lab.svg" width="100%" alt="Animated demos of computer vision, GANs, LLM attention and neural architecture search">
+
 </div>
 
-<hr>
+<div align="center">
+
+<img src="./assets/h-tools.svg" width="100%" alt="The arsenal">
+<img src="./assets/stack.svg" width="100%" alt="Python, C++, PyTorch, TensorFlow, OpenCV, Jupyter, Pandas, NumPy, SciPy, Docker, Git">
+
+</div>
 
 <div align="center">
-  <br>
-  <img src="https://profile-counter.glitch.me/RobelAmare/count.svg" alt="Visitor Count">
-  <br>
-  <sub><i>Execute. Learn. Iterate.</i></sub>
+
+<img src="./assets/h-stats.svg" width="100%" alt="Telemetry">
+<img src="https://github-readme-stats.vercel.app/api?username=RobelAmare&show_icons=true&rank_icon=github&icon_color=FF4FD8&hide_border=true&bg_color=0D1117&title_color=33E6F7&text_color=ffffff" height="180" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RobelAmare&layout=compact&hide_border=true&bg_color=0D1117&title_color=33E6F7&text_color=ffffff" height="180" alt="Top languages">
+<br>
+<img src="https://streak-stats.demolab.com?user=RobelAmare&hide_border=true&background=0D1117&ring=33E6F7&fire=FF4FD8&currStreakLabel=33E6F7&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8B949E" width="70%" alt="Contribution streak">
+<br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RobelAmare&theme=github_dark" width="90%" alt="Contribution history">
+
+</div>
+
+<div align="center">
+
+<!-- Appears after the snake workflow has run once -->
+<picture>
+  <img src="https://raw.githubusercontent.com/RobelAmare/RobelAmare/output/snake.svg" width="100%" alt="A snake eating my contribution graph">
+</picture>
+
+</div>
+
+<div align="center">
+
+<img src="./assets/footer.svg" width="100%" alt="Execute. Learn. Iterate.">
+<br>
+<img src="https://komarev.com/ghpvc/?username=RobelAmare&style=for-the-badge&color=0D1117&label=VISITORS" alt="Visitor count">
+
 </div>
