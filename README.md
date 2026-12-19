@@ -28,6 +28,4 @@
 <b>Automation</b> &nbsp; <code>Shell</code> <code>Telegram bots</code> <code>Git</code> <code>Docker</code>
 </p>
 
-<h3>🤝 Let's talk</h3>
 
-<p>Have a product to build, or a task you're tired of doing by hand? <a href="mailto:amarerobel2@gmail.com">Send me a note</a>. Bring the boring problem; I'll bring the robots.</p>
