@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="t">
+<title id="t">Robel Amare, full-stack developer and automation builder. A parcel travels a conveyor belt through four stations: idea, build, test and ship.</title>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#F4EFE4}
+.m{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.belt{animation:belt 1s linear infinite}
+@keyframes belt{to{stroke-dashoffset:-40}}
+.spin{animation:spin 2.5s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+.parcel{animation:run 8s cubic-bezier(.6,0,.4,1) infinite;transform:translateX(150px)}
+@keyframes run{0%{transform:translateX(-60px)}10%,22%{transform:translateX(150px)}32%,44%{transform:translateX(450px)}54%,66%{transform:translateX(750px)}76%,90%{transform:translateX(1050px)}100%{transform:translateX(1260px)}}
+.lamp{fill:#3A4358;animation:lamp 8s infinite}
+@keyframes lamp{0%,9%{fill:#3A4358}11%,22%{fill:#FFB547}24%,100%{fill:#5BD6A2}}
+.l2{animation-name:lamp2}.l3{animation-name:lamp3}.l4{animation-name:lamp4}
+@keyframes lamp2{0%,31%{fill:#3A4358}33%,44%{fill:#FFB547}46%,100%{fill:#5BD6A2}}
+@keyframes lamp3{0%,53%{fill:#3A4358}55%,66%{fill:#FFB547}68%,100%{fill:#5BD6A2}}
+@keyframes lamp4{0%,75%{fill:#3A4358}77%,100%{fill:#5BD6A2}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.lamp{fill:#5BD6A2}}
+</style>
+<rect width="1200" height="440" rx="18" fill="#141B2D"/>
+<text x="64" y="72" class="m" font-size="18" style="fill:#5BD6A2">$ whoami</text>
+<text x="60" y="152" font-size="76" font-weight="700">Robel Amare</text>
+<text x="64" y="198" font-size="28">Full-stack developer &amp; automation builder</text>
+<text x="64" y="236" font-size="20" style="fill:#A9B1C6">If I have to do it twice, it gets a script.</text>
+<line x1="0" y1="366" x2="1200" y2="366" stroke="#3A4358" stroke-width="18"/>
+<line class="belt" x1="0" y1="366" x2="1200" y2="366" stroke="#A9B1C6" stroke-width="4" stroke-dasharray="18 22"/>
+<g fill="none" stroke="#A9B1C6" stroke-width="3" stroke-dasharray="7 6">
+<circle class="spin" cx="60" cy="388" r="12"/><circle class="spin" cx="300" cy="388" r="12"/><circle class="spin" cx="600" cy="388" r="12"/><circle class="spin" cx="900" cy="388" r="12"/><circle class="spin" cx="1140" cy="388" r="12"/></g>
+<g class="parcel"><rect x="-27" y="313" width="54" height="44" rx="5" fill="#FFB547"/><rect x="-6" y="313" width="12" height="44" fill="#F4EFE4"/></g>
+<g stroke="#5C6680" stroke-width="5" fill="none"><path d="M104 366V288H196V366M404 366V288H496V366M704 366V288H796V366M1004 366V288H1096V366"/></g>
+<circle class="lamp" cx="150" cy="288" r="10"/><circle class="lamp l2" cx="450" cy="288" r="10"/><circle class="lamp l3" cx="750" cy="288" r="10"/><circle class="lamp l4" cx="1050" cy="288" r="10"/>
+<g class="m" font-size="17" text-anchor="middle"><text x="150" y="424">idea</text><text x="450" y="424">build</text><text x="750" y="424">test</text><text x="1050" y="424">ship</text></g>
+</svg>

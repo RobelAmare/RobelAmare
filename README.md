@@ -1,63 +1,33 @@
-<div align="center">
+<img src="./assets/pipeline.svg" width="100%" alt="Robel Amare, full-stack developer and automation builder">
 
-<img src="./github-readme/assets/hero.svg" width="100%" alt="Robel Amare: AI and Machine Learning Enthusiast">
+<p align="center">
+  <a href="https://ship1-tan.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/robel-amare"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:amarerobel2@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/RobelAmare?tab=repositories"><b>Repositories</b></a>
+</p>
 
-</div>
+<h3>Hello 👋</h3>
 
-<div align="center">
+<p>I build web applications from the database to the button, then automate the chores around them. My aim is software that is dependable, clear to use, and quietly does its job while everyone gets on with theirs.</p>
 
-<a href="https://github.com/RobelAmare"><img src="./github-readme/assets/btn-github.svg" width="200" alt="GitHub"></a>&nbsp;&nbsp;
-<a href="mailto:amarerobel2@gmail.com"><img src="./github-readme/assets/btn-gmail.svg" width="200" alt="Email"></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/robel-amare"><img src="./github-readme/assets/btn-linkedin.svg" width="200" alt="LinkedIn"></a>
+<h3>⚙️ What I do</h3>
 
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top"><b>Full-stack development</b><br>Web apps, APIs, data models and bots, designed and delivered end to end.</td>
+    <td width="50%" valign="top"><b>Automation</b><br>Scripts, scheduled jobs and integrations that retire repetitive work.</td>
+  </tr>
+</table>
 
-<div align="center">
+<h3>🧰 Toolbox</h3>
 
-<img src="./github-readme/assets/h-about.svg" width="100%" alt="About me">
-<img src="./github-readme/assets/terminal.svg" width="100%" alt="Learning Deep Learning and Computer Vision. Exploring GANs and LLMs. Building scalable ML pipelines. Ask me about Neural Architecture Search.">
+<p>
+<b>Front end</b> &nbsp; <code>TypeScript</code> <code>React</code> <code>Next.js</code><br>
+<b>Back end</b> &nbsp; <code>Node.js</code> <code>Python</code> <code>Prisma</code><br>
+<b>Automation</b> &nbsp; <code>Shell</code> <code>Telegram bots</code> <code>Git</code> <code>Docker</code>
+</p>
 
-</div>
+<h3>🤝 Let's talk</h3>
 
-<div align="center">
-
-<img src="./github-readme/assets/h-lab.svg" width="100%" alt="The lab">
-<img src="./github-readme/assets/lab.svg" width="100%" alt="Animated demos of computer vision, GANs, LLM attention and neural architecture search">
-
-</div>
-
-<div align="center">
-
-<img src="./github-readme/assets/h-tools.svg" width="100%" alt="The arsenal">
-<img src="./github-readme/assets/stack.svg" width="100%" alt="Python, C++, PyTorch, TensorFlow, OpenCV, Jupyter, Pandas, NumPy, SciPy, Docker, Git">
-
-</div>
-
-<div align="center">
-
-<img src="./github-readme/assets/h-stats.svg" width="100%" alt="Telemetry">
-<img src="https://github-readme-stats.vercel.app/api?username=RobelAmare&show_icons=true&rank_icon=github&icon_color=FF4FD8&hide_border=true&bg_color=0D1117&title_color=33E6F7&text_color=ffffff" height="180" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RobelAmare&layout=compact&hide_border=true&bg_color=0D1117&title_color=33E6F7&text_color=ffffff" height="180" alt="Top languages">
-<br>
-<img src="https://streak-stats.demolab.com?user=RobelAmare&hide_border=true&background=0D1117&ring=33E6F7&fire=FF4FD8&currStreakLabel=33E6F7&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8B949E" width="70%" alt="Contribution streak">
-<br>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RobelAmare&theme=github_dark" width="90%" alt="Contribution history">
-
-</div>
-
-<div align="center">
-
-<!-- Appears after the snake workflow has run once -->
-<picture>
-  <img src="https://raw.githubusercontent.com/RobelAmare/RobelAmare/output/snake.svg" width="100%" alt="A snake eating my contribution graph">
-</picture>
-
-</div>
-
-<div align="center">
-
-<img src="./github-readme/assets/footer.svg" width="100%" alt="Execute. Learn. Iterate.">
-<br>
-<img src="https://komarev.com/ghpvc/?username=RobelAmare&style=for-the-badge&color=0D1117&label=VISITORS" alt="Visitor count">
-
-</div>
+<p>Have a product to build, or a task you're tired of doing by hand? <a href="mailto:amarerobel2@gmail.com">Send me a note</a>. Bring the boring problem; I'll bring the robots.</p>
