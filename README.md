@@ -1,7 +1,6 @@
 <img src="./assets/pipeline.svg" width="100%" alt="Robel Amare, full-stack developer and automation builder">
 
 <p align="center">
-  <a href="https://ship1-tan.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/robel-amare"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:amarerobel2@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/RobelAmare?tab=repositories"><b>Repositories</b></a>
